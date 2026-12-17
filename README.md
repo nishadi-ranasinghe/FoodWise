@@ -1,7 +1,7 @@
 # FoodWise – Recipe & Nutrition Explorer
 
 A responsive portfolio-ready web project. Search for a dish to view a recipe, ingredient list, cooking steps, general ingredient insights and estimated nutrition per serving.
-
+live link - https://nishadi-ranasinghe.github.io/FoodWise/
 ## Run locally
 1. Install Node.js.
 2. Extract the ZIP and open this folder in VS Code.
